@@ -1,0 +1,61 @@
+/**
+ * DYVIN locked icon map (spec §9).
+ * One icon = one meaning, everywhere. Add new concepts here before using them.
+ */
+import {
+  ArrowUpRight,
+  Bell,
+  Bot,
+  ChevronsUpDown,
+  CircleAlert,
+  CircleCheck,
+  Cpu,
+  Download,
+  FileBarChart2,
+  Inbox,
+  LayoutDashboard,
+  Link2,
+  MessageSquareText,
+  Minus,
+  Quote,
+  Radar,
+  Search,
+  SearchX,
+  Settings2,
+  SlidersHorizontal,
+  Sparkles,
+  TrendingDown,
+  TrendingUp,
+  TriangleAlert,
+  Users,
+} from "lucide-react";
+
+export const icons = {
+  overview: LayoutDashboard,
+  visibility: Radar,
+  prompts: MessageSquareText,
+  competitors: Users,
+  sources: Link2,
+  insights: Sparkles,
+  agents: Bot,
+  reports: FileBarChart2,
+  settings: Settings2,
+  trendUp: TrendingUp,
+  trendDown: TrendingDown,
+  noChange: Minus,
+  export: Download,
+  filter: SlidersHorizontal,
+  search: Search,
+  notifications: Bell,
+  workspaceSwitch: ChevronsUpDown,
+  citation: Quote,
+  modelFallback: Cpu,
+  drillDown: ArrowUpRight,
+  emptyData: Inbox,
+  emptyResults: SearchX,
+  success: CircleCheck,
+  warning: TriangleAlert,
+  danger: CircleAlert,
+} as const;
+
+export type IconName = keyof typeof icons;
